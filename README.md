@@ -30,6 +30,6 @@ Model açık zeminde tek ve koyu bir geometrik şekil için tasarlandı. Gerçek
 
 ## Ekran görüntüleri
 
-![Kare tahmini](docs/kare.png)
-
-![Üçgen tahmini](docs/ucgen.png)
+<img src="docs/daire.png" alt="Daire tahmini" width="360">
+<img src="docs/kare.png" alt="Kare tahmini" width="360">
+<img src="docs/ucgen.png" alt="Üçgen tahmini" width="360">
